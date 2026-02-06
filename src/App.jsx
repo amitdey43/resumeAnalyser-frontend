@@ -396,7 +396,7 @@ const ResumeAnalyzer = () => {
               </h3>
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-                {results.improvements.map((tip, idx) => (
+                {results?.improvements?.map((tip, idx) => (
                   <div key={idx} className="relative flex gap-4 p-5 rounded-2xl bg-gradient-to-br from-orange-50 to-white border border-orange-100 shadow-sm hover:shadow-md hover:shadow-orange-100/50 hover:border-orange-200 transition-all duration-300 hover:-translate-y-1 group">
                     <div className="mt-0.5 min-w-[32px]">
                       <div className="w-8 h-8 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center text-sm font-bold border border-orange-200 shadow-inner group-hover:scale-110 transition-transform">
