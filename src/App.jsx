@@ -145,8 +145,8 @@ const ResumeAnalyzer = () => {
           })),
         improvements: res.data?.suggestions
       });
-      const mockResumeSkills = res.data?.resume_skills?.length ? res.data.resume_skills : ["React", "JavaScript", "Communication", "Teamwork"];
-      const mockJobSkills = res.data?.job_required_skills?.length ? res.data.job_required_skills : ["React", "Node.js", "Python", "AWS", "Communication"];
+      const mockResumeSkills = res.data?.resume_skills || [];
+      const mockJobSkills = res.data?.job_required_skills || [];
       
       setResumeSkill(mockResumeSkills);
       setJobSkill(mockJobSkills);
