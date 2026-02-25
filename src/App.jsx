@@ -129,7 +129,7 @@ const ResumeAnalyzer = () => {
     form.append("resume", file);
     form.append("jobDescrip", jobDescription);
 
-    axios.post("https://resumeanalyser-1-8asz.onrender.com/predict", form, {
+    axios.post("https://resumeanalyser-2.onrender.com/predict", form, {
       headers: {
         "Content-Type": "multipart/form-data"
       }
